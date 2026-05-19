@@ -1,0 +1,24 @@
+{
+  "id": "lovemaps-Dungeons-062",
+  "title": "Lovemaps-Dungeons-062",
+  "description": "<p>This is a sample description</p>",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "maximum": "13",
+    "verified": "13"
+  },
+  "author": "Lovemaps",
+  "packs": [
+    {
+      "name": "maps",
+      "label": "062-OotDL-ISLAND OF YONDER",
+      "path": "/packs/lovemaps-maps.db",
+      "entity": "Scene",
+      "type": "Scene"
+    }
+  ],
+  "url": "https://www.patreon.com/lovemaps_dungeons",
+  "manifest": "https://raw.githubusercontent.com/PieterBos94/temp-map/main/module.json",
+  "download": "https://raw.githubusercontent.com/PieterBos94/temp-map/main/yonder.zip"
+}
