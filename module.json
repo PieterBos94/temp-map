@@ -1,18 +1,18 @@
 {
-  "id": "lovemaps-Dungeons-061",
-  "title": "Lovemaps-Dungeons-061",
+  "id": "lovemaps-Dungeons-070",
+  "title": "Lovemaps-Dungeons-070",
   "description": "<p>This is a sample description</p>",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "12",
-    "maximum": "13",
-    "verified": "13"
+    "maximum": "14",
+    "verified": "14"
   },
   "author": "Lovemaps",
   "packs": [
     {
       "name": "maps",
-      "label": "061-OotDL-ISLAND OF THEMIS",
+      "label": "070-OotDL-TITAN'S FOLLY",
       "path": "/packs/lovemaps-maps.db",
       "entity": "Scene",
       "type": "Scene"
@@ -20,5 +20,5 @@
   ],
   "url": "https://www.patreon.com/lovemaps_dungeons",
   "manifest": "https://raw.githubusercontent.com/PieterBos94/temp-map/main/module.json",
-  "download": "https://raw.githubusercontent.com/PieterBos94/temp-map/main/themis_island.zip"
+  "download": "https://raw.githubusercontent.com/PieterBos94/temp-map/main/titans_folly.zip"
 }
